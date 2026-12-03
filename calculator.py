@@ -49,4 +49,4 @@ elif choice == "5":
     print(f"{temp}°F = {fahrenheit_to_celsius(temp)}°C")
 
 else:
-    print("Invalid option! Please run again and choose 1-4.")
+    print("Invalid option! Please run again and choose 1-5.")
